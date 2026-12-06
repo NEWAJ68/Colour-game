@@ -1,0 +1,6 @@
+{
+  "name": "Magic Pencil World",
+  "description": "A magical kids coloring game with 3D colored pencils, 150+ guided illustrations, smart color suggestions, local gallery, and cheerful completion rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
